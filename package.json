@@ -1,6 +1,6 @@
 {
   "name": "@felipeab10/dsh-agent-teams",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "Equipes de agentes no DSH: um orquestrador e agentes subordinados por especialidade, cada um com provider/modelo próprios. Painel visual para criar agentes por projeto.",

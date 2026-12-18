@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Equipes de agentes (agent-teams)",
+    "description": "Um orquestrador e agentes subordinados por especialidade, cada um com provider e modelo próprios. Configure equipes de agentes por projeto no painel visual.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Agent teams",
+    "description": "An orchestrator with subordinate specialist agents, each with its own provider and model. Configure agent teams per project in the visual panel.",
+    "detail": "docs/DETAIL.md"
+  }
+}
